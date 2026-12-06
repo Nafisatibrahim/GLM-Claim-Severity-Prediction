@@ -44,18 +44,26 @@ Insurers price on **frequency × severity**. This project models severity: *once
 
 Raw data lives in `data/raw/` and is not committed.
 
+**Modelling table** (built in [`notebooks/00_data_profiling.ipynb`](notebooks/00_data_profiling.ipynb)): 24,944 policies with at least one claim, 26,444 claims, 9 features. Target: average cost per claim. Weight: number of claims.
+
+**Key data findings:**
+- 195 claims (6 policies, 1.3% of total cost) have no matching policy, so no features. Removed.
+- 9,116 policies report claims but have no claim amounts, almost all from the first batch of policy IDs. Removed.
+- Claim costs are heavily right-skewed: median €1,172, mean €2,279. The top 1% of claims make up 38% of the total cost. No capping: these are real claims.
+- 37% of claims are one of three fixed amounts (€1,128.12, €1,172, €1,204), likely standard settlements between insurers. This will limit how predictable severity is.
+
 ## Plan & checklist
 
 <p align="center">
-  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (in progress), Model (to do), Learn (to do)" width="100%">
+  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (acquisition, join and profiling done, EDA to do), Model (to do), Learn (to do)" width="100%">
 </p>
 
 Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
 
 - [x] 1. Problem formulation
 - [x] 2. Success metrics (technical + business)
-- [ ] 3. Data acquisition & join *(acquisition done; join next)*
-- [ ] 4. Data profiling & quality checks *(in progress)*
+- [x] 3. Data acquisition & join
+- [x] 4. Data profiling & quality checks
 - [ ] 5. Exploratory data analysis
 - [ ] 6. Train/test split
 - [ ] 7. Preprocessing & feature engineering
@@ -71,7 +79,8 @@ Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
 ├── assets/             # README images (banner, roadmap, icons)
 ├── data/
 │   ├── raw/            # original downloads (git-ignored)
-│   └── processed/      # cleaned / modelling tables (git-ignored)
+│   ├── processed/      # cleaned / modelling tables (git-ignored)
+│   └── exports/        # CSV exports for Power BI / Excel (git-ignored)
 ├── notebooks/          # exploration and narrative, numbered (01_eda.ipynb, ...)
 ├── src/                # reusable code: data loading, features, metrics, models
 ├── tests/              # unit tests for src/
