@@ -55,7 +55,7 @@ Raw data lives in `data/raw/` and is not committed.
 ## Plan & checklist
 
 <p align="center">
-  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (acquisition, join and profiling done, EDA to do), Model (to do), Learn (to do)" width="100%">
+  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (acquisition, join and profiling done, EDA in progress), Model (train/test split done), Learn (to do)" width="100%">
 </p>
 
 Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
@@ -64,8 +64,8 @@ Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
 - [x] 2. Success metrics (technical + business)
 - [x] 3. Data acquisition & join
 - [x] 4. Data profiling & quality checks
-- [ ] 5. Exploratory data analysis
-- [ ] 6. Train/test split
+- [ ] 5. Exploratory data analysis *(in progress)*
+- [x] 6. Train/test split
 - [ ] 7. Preprocessing & feature engineering
 - [ ] 8. Modelling: baseline, Gamma GLM, LightGBM
 - [ ] 9. Evaluation: how predictable is severity?
