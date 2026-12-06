@@ -55,7 +55,7 @@ Raw data lives in `data/raw/` and is not committed.
 ## Plan & checklist
 
 <p align="center">
-  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (acquisition, join and profiling done, EDA in progress), Model (train/test split done), Learn (to do)" width="100%">
+  <img src="assets/roadmap.svg" alt="Project roadmap: Frame (done), Data (acquisition, join and profiling done, EDA in progress), Model (train/test split done, features and models in progress), Learn (to do)" width="100%">
 </p>
 
 Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
@@ -66,8 +66,8 @@ Detailed plan, metric definitions, and decision log: **[plan.md](plan.md)**
 - [x] 4. Data profiling & quality checks
 - [ ] 5. Exploratory data analysis *(in progress)*
 - [x] 6. Train/test split
-- [ ] 7. Preprocessing & feature engineering
-- [ ] 8. Modelling: baseline, Gamma GLM, LightGBM
+- [ ] 7. Preprocessing & feature engineering *(in progress)*
+- [ ] 8. Modelling: baseline, Gamma GLM, LightGBM *(in progress)*
 - [ ] 9. Evaluation: how predictable is severity?
 - [ ] 10. Driver analysis: GLM relativities, SHAP values
 - [ ] 11. Conclusion: what makes a claim expensive, and is it predictable at underwriting?
