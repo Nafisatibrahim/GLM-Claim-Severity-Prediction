@@ -24,3 +24,9 @@ Thumbs.db
 
 # Personal planning notes
 plan.md
+
+# Social media drafts (never publish)
+assets/social/
+
+# Local exports for Power BI / Excel (never commit data)
+data/exports/
