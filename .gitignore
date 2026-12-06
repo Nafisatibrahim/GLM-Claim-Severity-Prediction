@@ -30,3 +30,8 @@ assets/social/
 
 # Local exports for Power BI / Excel (never commit data)
 data/exports/
+
+# MLflow local tracking data (runs, metrics, saved models)
+mlruns/
+mlartifacts/
+mlflow.db
